@@ -1,1 +1,22 @@
-# skills-agentes-gkb
+# Skills dos agentes Grok Bot do Breno
+
+Skills reutilizáveis compartilhadas por todos os agentes do Breno (Donizete Imóveis, Imoview, SIGA Santo André, QuintoAndar, WhatsApp).
+
+| Skill | Descrição |
+| --- | --- |
+| [abrir-conversa-whatsapp-por-n-mero-novo](skills/abrir-conversa-whatsapp-por-n-mero-novo/) | Use this when starting a WhatsApp Web (Business) chat with a phone number that is not already in chats/contacts — main search finds nothing; open Nova conversa instead. |
+| [acessar-imoview-login-2fa](skills/acessar-imoview-login-2fa/) | Use this when you need to sign in to Imoview (app.imoview.com.br) and it asks for login, password or the 'Autenticação 2 Fatores' e-mail code. |
+| [buscar-s-q-l-no-siga-santo-andr](skills/buscar-s-q-l-no-siga-santo-andr/) | Use this when looking up lot measurements, owner name and IPTU for a Santo André address on SIGA ("siga iptu"). Lean flow, target under 1 minute: 3rd left-toolbar icon (#search_sql), read measurements off the map, then go straight to the IPTU Capa (fallback: Certidão de Valor Venal by S/Q/L when the IPTU site hangs); fixed report format for houses. |
+| [cadastrar-im-vel-no-imoview](skills/cadastrar-im-vel-no-imoview/) | Use this when cadastrando casa/sobrado no Imoview a partir de anúncio + conferência SIGA/IPTU Santo André (fluxo ensinado por Breno). |
+| [captar-casas-quintoandar-com-n-mero-imoview-e-no](skills/captar-casas-quintoandar-com-n-mero-imoview-e-no/) | Use when Breno asks to pick recent QuintoAndar houses for sale in Santo André (price floor, photo count or amenity filter such as churrasqueira), find the correct house number (facade or Street View), check Imoview, and add the new ones to the top of a Notion page while skipping ones already listed. |
+| [captar-casas-recentes-do-quintoandar-no-notion](skills/captar-casas-recentes-do-quintoandar-no-notion/) | Use this when asked to pick the N most recent QuintoAndar houses for sale in a city (above a price, with more than X photos), skip the ones already on a Notion page, and add them to the top of that page. |
+| [dar-baixa-em-im-vel-no-imoview](skills/dar-baixa-em-im-vel-no-imoview/) | Use this when Breno asks to "dar baixa" num imóvel no Imoview porque o proprietário disse que foi locado, vendido, não está mais à venda etc. Registra uma atividade (Coment.) no histórico do imóvel, com título detalhando a situação, e a Simone e o captador (exceto quando é o próprio Breno) como convidados. |
+| [escrever-msg-em-cada-lead-ativo-no-imoview](skills/escrever-msg-em-cada-lead-ativo-no-imoview/) | Use this when Breno asks to write/register "MSG" (or another short text) as an interaction on each active lead (atendimento) in Imoview. |
+| [listar-leads-do-dia-no-imoview](skills/listar-leads-do-dia-no-imoview/) | Use this when the user asks for today's (or a given day's) leads/atendimentos in Imoview, or which leads received today still have no contact. |
+| [ouvir-audio-whatsapp](skills/ouvir-audio-whatsapp/) | Use this when you need to listen to, transcribe or understand a WhatsApp voice message (áudio) received through wacli on Breno's Macs. |
+| [pedir-placa-no-imoview](skills/pedir-placa-no-imoview/) | Use this when Breno asks to pedir/solicitar placa (VENDE) no Imoview for a property whose owner authorized the placa: registers a 'Coment.' activity for Simone to schedule the installation. |
+| [primeiro-contato-whatsapp-lead](skills/primeiro-contato-whatsapp-lead/) | Use when drafting or sending the first WhatsApp contact to a new buyer lead (Lais/site/Instagram/Zap), in short multi-part messages. |
+| [primeiro-contato-whatsapp-vendedor](skills/primeiro-contato-whatsapp-vendedor/) | Use when drafting or sending the first WhatsApp contact to a property owner/seller (proprietário/vendedor), after confirming the number on Breno's 3 WhatsApp accounts and reading Imoview history/notes. |
+| [ranking-de-vendas-por-corretor-no-imoview](skills/ranking-de-vendas-por-corretor-no-imoview/) | Use this when asked for a ranking of vendas (or the vendas of a period) in Imoview by corretor, or how many properties are in proposta now; read-only, counts only visita → proposta → Vendido. |
+| [reordenar-fotos-no-imoview](skills/reordenar-fotos-no-imoview/) | Use this when reordering property photos in Imoview Gerenciar fotos by click-and-drag. If the photos came from a numbered Drive folder (ad order), follow the numbers 1..N; otherwise sala → cozinha → quartos → banheiros → demais. Always click Salvar alterações (gallery limit 60 photos). |
+| [sem-retornos](skills/sem-retornos/) | Use quando Breno pedir textos de retomada (follow-up) no WhatsApp para leads 'Sem retorno' que já receberam a primeira apresentação. |
